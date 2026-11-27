@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ai-productivity-001",
+    "status": "pending",
+    "language": "en",
+    "title": "3 Ways AI Can Make Your Work Easier",
+    "hook": "AI can save time on everyday work.",
+    "scenes": [
+      {"heading": "SAVE TIME", "body": "Let AI help organise repetitive tasks.", "seconds": 5},
+      {"heading": "CREATE FASTER", "body": "Turn a rough idea into a content draft.", "seconds": 5},
+      {"heading": "RESPOND SMARTER", "body": "Use assistants to prepare customer replies.", "seconds": 5}
+    ],
+    "call_to_action": "Follow for practical AI tips.",
+    "caption": "Three practical ways to use AI in everyday work. Save this Reel for later.",
+    "hashtags": ["AI", "AITools", "BusinessAutomation", "AICreator"],
+    "voiceover_path": ""
+  }
+]
